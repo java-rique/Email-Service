@@ -1,0 +1,29 @@
+{
+    "_type": "export",
+    "__export_format": 4,
+    "resources": [
+        {
+            "_type": "workspace",
+            "_id": "wrk_gmail_sender",
+            "name": "Gmail Sender"
+        },
+        {
+            "_type": "request",
+            "_id": "req_send_mail",
+            "parentId": "wrk_gmail_sender",
+            "name": "Enviar Email",
+            "method": "POST",
+            "url": "http://localhost:8080/mail/send",
+            "headers": [
+                {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "mimeType": "application/json",
+                "text": "{\n  \"to\": \"destino@gmail.com\",\n  \"subject\": \"Teste Insomnia\",\n  \"body\": \"Email enviado via Insomnia!\"\n}"
+            }
+        }
+    ]
+}
